@@ -1,0 +1,1 @@
+export const LOGO_URL = "https://lh3.googleusercontent.com/gg-dl/ABS2GSkuMBUvSVGw2iluEENn9mqwWlfwOwyGnfw5RVypv4K_3k85qfI_FRYyhgWZLirCJyqUvj_9yVLoCitnrlHR-ehPjrUQ17tEVky-f_2QUPIeSTZ1v7Ff6FIxqx2Q6W9FboG5Sb-se5OuG12AlWl3WYiDo5f9EPxQGgDUQ0TU9ko619fx=s1024-rj";
